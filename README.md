@@ -14,15 +14,15 @@ x install hurl
 
 ## Code insight
 
-Total: **95,185** lines of code across **1053** files in the top 5 languages.
+Total: **95,192** lines of code across **1054** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Rust | 60,131 | 6,162 | 5,463 | 276 |
 | Json | 13,649 | 0 | 0 | 31 |
 | Html | 7,731 | 0 | 48 | 27 |
-| Python | 6,550 | 212 | 1,441 | 200 |
-| Sh | 3,447 | 670 | 824 | 519 |
+| Python | 6,551 | 212 | 1,441 | 200 |
+| Sh | 3,449 | 671 | 826 | 520 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **95,185** lines of code across **1053** files in the top 5 languages.
 ## Release
 
 - **Latest**: `8.1.0` (2026-10-28)
-- **Last commit**: 2026-11-28
+- **Last commit**: 2026-11-29
 - **Assets in release**: 16
 
 ## Popularity
 
-- **Stars**: 19,390 · **Forks**: 756 · **Open issues**: 997 · **Contributors**: 289
+- **Stars**: 19,399 · **Forks**: 758 · **Open issues**: 997 · **Contributors**: 289
 
 ## Totals (cumulative)
 
-- **Releases**: 32 · **Merged PRs**: 3356 · **Open PRs**: 1 · **Closed issues**: 797 · **Open issues**: 200 · **Commits**: 4708
+- **Releases**: 32 · **Merged PRs**: 3357 · **Open PRs**: 3 · **Closed issues**: 797 · **Open issues**: 200 · **Commits**: 4709
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 48 | 1 | 3 | 2 | 71 |
-| last60d | 2026-09-30 | 1 | 115 | 1 | 16 | 6 | 142 |
-| 90d | 2026-08-31 | 1 | 161 | 1 | 22 | 6 | 202 |
-| last180d | 2026-06-02 | 1 | 296 | 1 | 36 | 10 | 357 |
-| 360d | 2025-12-04 | 3 | 634 | 1 | 67 | 23 | 789 |
-| last720d | 2024-12-09 | 7 | 1357 | 1 | 220 | 76 | 1710 |
+| 30d | 2026-10-31 | 0 | 49 | 3 | 3 | 2 | 0 |
+| last60d | 2026-10-01 | 1 | 115 | 3 | 16 | 6 | 0 |
+| 90d | 2026-09-01 | 1 | 162 | 3 | 20 | 6 | 0 |
+| last180d | 2026-06-03 | 1 | 295 | 3 | 36 | 10 | 0 |
+| 360d | 2025-12-05 | 3 | 633 | 3 | 66 | 23 | 0 |
+| last720d | 2024-12-10 | 7 | 1356 | 3 | 219 | 75 | 1708 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for hurl lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:20:09Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T08:36:06Z._
