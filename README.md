@@ -38,22 +38,22 @@ Total: **95,178** lines of code across **1055** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 19,461 · **Forks**: 761 · **Open issues**: 997 · **Contributors**: 289
+- **Stars**: 19,480 · **Forks**: 763 · **Open issues**: 997 · **Contributors**: 289
 
 ## Totals (cumulative)
 
-- **Releases**: 32 · **Merged PRs**: 3369 · **Open PRs**: 3 · **Closed issues**: 797 · **Open issues**: 200 · **Commits**: 4724
+- **Releases**: 32 · **Merged PRs**: 3369 · **Open PRs**: 4 · **Closed issues**: 797 · **Open issues**: 200 · **Commits**: 4724
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 57 | 3 | 2 | 1 | 77 |
-| last60d | 2026-10-06 | 1 | 121 | 3 | 15 | 5 | 149 |
-| 90d | 2026-09-06 | 1 | 163 | 3 | 19 | 6 | 197 |
-| last180d | 2026-06-08 | 1 | 297 | 3 | 35 | 9 | 360 |
-| 360d | 2025-12-10 | 3 | 641 | 3 | 65 | 22 | 799 |
-| last720d | 2024-12-15 | 7 | 1361 | 3 | 219 | 74 | 1714 |
+| 30d | 2026-11-06 | 0 | 51 | 4 | 2 | 1 | 77 |
+| last60d | 2026-10-07 | 1 | 119 | 4 | 15 | 5 | 149 |
+| 90d | 2026-09-07 | 1 | 161 | 4 | 19 | 6 | 197 |
+| last180d | 2026-06-09 | 1 | 294 | 4 | 35 | 9 | 360 |
+| 360d | 2025-12-11 | 3 | 639 | 4 | 65 | 22 | 799 |
+| last720d | 2024-12-16 | 7 | 1357 | 4 | 219 | 74 | 1712 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for hurl lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T01:33:30Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:31:05Z._
