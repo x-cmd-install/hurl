@@ -38,7 +38,7 @@ Total: **95,178** lines of code across **1055** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 19,523 · **Forks**: 765 · **Open issues**: 998 · **Contributors**: 290
+- **Stars**: 19,526 · **Forks**: 767 · **Open issues**: 998 · **Contributors**: 289
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **95,178** lines of code across **1055** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 52 | 2 | 2 | 1 | 64 |
-| last60d | 2026-10-10 | 1 | 119 | 2 | 13 | 6 | 138 |
-| 90d | 2026-09-10 | 1 | 155 | 2 | 19 | 7 | 179 |
-| last180d | 2026-06-12 | 1 | 292 | 2 | 35 | 10 | 349 |
-| 360d | 2025-12-14 | 3 | 640 | 2 | 65 | 23 | 779 |
-| last720d | 2024-12-19 | 7 | 1352 | 2 | 215 | 75 | 1706 |
+| 30d | 2026-11-10 | 0 | 51 | 2 | 2 | 1 | 64 |
+| last60d | 2026-10-11 | 1 | 119 | 2 | 13 | 6 | 138 |
+| 90d | 2026-09-11 | 1 | 151 | 2 | 18 | 7 | 179 |
+| last180d | 2026-06-13 | 1 | 290 | 2 | 34 | 10 | 349 |
+| 360d | 2025-12-15 | 3 | 637 | 2 | 65 | 23 | 779 |
+| last720d | 2024-12-20 | 7 | 1350 | 2 | 214 | 75 | 1701 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for hurl lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:24:07Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T14:36:09Z._
