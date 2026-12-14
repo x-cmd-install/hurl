@@ -33,27 +33,27 @@ Total: **95,245** lines of code across **1058** files in the top 5 languages.
 ## Release
 
 - **Latest**: `8.1.0` (2026-10-28)
-- **Last commit**: 2026-12-12
+- **Last commit**: 2026-12-14
 - **Assets in release**: 16
 
 ## Popularity
 
-- **Stars**: 19,526 · **Forks**: 765 · **Open issues**: 998 · **Contributors**: 289
+- **Stars**: 19,536 · **Forks**: 767 · **Open issues**: 998 · **Contributors**: 289
 
 ## Totals (cumulative)
 
-- **Releases**: 32 · **Merged PRs**: 3377 · **Open PRs**: 3 · **Closed issues**: 797 · **Open issues**: 201 · **Commits**: 4733
+- **Releases**: 32 · **Merged PRs**: 3378 · **Open PRs**: 4 · **Closed issues**: 797 · **Open issues**: 201 · **Commits**: 4734
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 46 | 3 | 2 | 1 | 48 |
-| last60d | 2026-10-14 | 1 | 115 | 3 | 12 | 5 | 122 |
-| 90d | 2026-09-14 | 1 | 147 | 3 | 17 | 7 | 173 |
-| last180d | 2026-06-16 | 1 | 292 | 3 | 32 | 10 | 336 |
-| 360d | 2025-12-18 | 3 | 634 | 3 | 65 | 23 | 761 |
-| last720d | 2024-12-23 | 7 | 1351 | 3 | 214 | 75 | 1702 |
+| 30d | 2026-11-14 | 0 | 43 | 4 | 2 | 1 | 49 |
+| last60d | 2026-10-15 | 1 | 112 | 4 | 9 | 5 | 123 |
+| 90d | 2026-09-15 | 1 | 147 | 4 | 17 | 7 | 174 |
+| last180d | 2026-06-17 | 1 | 290 | 4 | 32 | 10 | 337 |
+| 360d | 2025-12-19 | 3 | 635 | 4 | 65 | 23 | 762 |
+| last720d | 2024-12-24 | 7 | 1352 | 4 | 214 | 75 | 1703 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for hurl lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:22:55Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T14:19:57Z._
