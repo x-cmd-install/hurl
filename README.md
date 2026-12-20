@@ -33,27 +33,27 @@ Total: **95,244** lines of code across **1058** files in the top 5 languages.
 ## Release
 
 - **Latest**: `8.1.0` (2026-10-28)
-- **Last commit**: 2026-12-18
+- **Last commit**: 2026-12-19
 - **Assets in release**: 16
 
 ## Popularity
 
-- **Stars**: 19,468 · **Forks**: 767 · **Open issues**: 1,000 · **Contributors**: 290
+- **Stars**: 19,469 · **Forks**: 767 · **Open issues**: 1,000 · **Contributors**: 290
 
 ## Totals (cumulative)
 
-- **Releases**: 32 · **Merged PRs**: 3387 · **Open PRs**: 2 · **Closed issues**: 797 · **Open issues**: 203 · **Commits**: 4744
+- **Releases**: 32 · **Merged PRs**: 3389 · **Open PRs**: 3 · **Closed issues**: 797 · **Open issues**: 203 · **Commits**: 4746
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 47 | 2 | 2 | 3 | 59 |
-| last60d | 2026-10-20 | 1 | 108 | 2 | 5 | 6 | 133 |
-| 90d | 2026-09-20 | 1 | 152 | 2 | 17 | 9 | 184 |
-| last180d | 2026-06-22 | 1 | 289 | 2 | 31 | 12 | 347 |
-| 360d | 2025-12-24 | 3 | 632 | 2 | 65 | 24 | 772 |
-| last720d | 2024-12-29 | 7 | 1356 | 2 | 214 | 77 | 1712 |
+| 30d | 2026-11-20 | 0 | 48 | 3 | 2 | 3 | 44 |
+| last60d | 2026-10-21 | 1 | 107 | 3 | 5 | 6 | 113 |
+| 90d | 2026-09-21 | 1 | 152 | 3 | 17 | 9 | 180 |
+| last180d | 2026-06-23 | 1 | 290 | 3 | 31 | 12 | 340 |
+| 360d | 2025-12-25 | 3 | 634 | 3 | 65 | 24 | 767 |
+| last720d | 2024-12-30 | 7 | 1357 | 3 | 213 | 77 | 1711 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for hurl lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:07:18Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T04:54:56Z._
