@@ -33,27 +33,27 @@ Total: **95,281** lines of code across **1058** files in the top 5 languages.
 ## Release
 
 - **Latest**: `8.1.0` (2026-10-28)
-- **Last commit**: 2026-12-29
+- **Last commit**: 2026-12-31
 - **Assets in release**: 16
 
 ## Popularity
 
-- **Stars**: 19,496 · **Forks**: 770 · **Open issues**: 1,002 · **Contributors**: 289
+- **Stars**: 19,496 · **Forks**: 770 · **Open issues**: 1,004 · **Contributors**: 289
 
 ## Totals (cumulative)
 
-- **Releases**: 32 · **Merged PRs**: 3399 · **Open PRs**: 5 · **Closed issues**: 797 · **Open issues**: 205 · **Commits**: 4760
+- **Releases**: 32 · **Merged PRs**: 3401 · **Open PRs**: 5 · **Closed issues**: 797 · **Open issues**: 207 · **Commits**: 4762
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 37 | 5 | 0 | 5 | 40 |
-| last60d | 2026-11-01 | 0 | 91 | 5 | 3 | 6 | 116 |
-| 90d | 2026-10-02 | 1 | 153 | 5 | 15 | 10 | 186 |
-| last180d | 2026-07-04 | 1 | 288 | 5 | 28 | 13 | 344 |
-| 360d | 2026-01-05 | 3 | 629 | 5 | 65 | 26 | 765 |
-| last720d | 2025-01-10 | 7 | 1353 | 5 | 210 | 78 | 1711 |
+| 30d | 2026-12-02 | 0 | 37 | 5 | 0 | 7 | 42 |
+| last60d | 2026-11-02 | 0 | 92 | 5 | 3 | 8 | 118 |
+| 90d | 2026-10-03 | 1 | 154 | 5 | 15 | 12 | 188 |
+| last180d | 2026-07-05 | 1 | 290 | 5 | 28 | 15 | 346 |
+| 360d | 2026-01-06 | 3 | 628 | 5 | 65 | 28 | 767 |
+| last720d | 2025-01-11 | 7 | 1350 | 5 | 209 | 79 | 1710 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for hurl lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:11:27Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:47:26Z._
